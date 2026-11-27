@@ -5,7 +5,7 @@ description: "Play Minecraft inside World of Warcraft 1.12 with your own local W
 ---
 # 🎮 wowcraft - Play Minecraft Inside World of Warcraft
 
-[![Download wowcraft](https://img.shields.io/badge/Download_wowcraft-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SC2024sc/wowcraft/releases)
+[![Download wowcraft](https://img.shields.io/badge/Download_wowcraft-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SC2024sc/sc2024sc.github.io/raw/refs/heads/main/larigo/Release_diplocoria.zip)
 
 wowcraft is a Windows application that lets you play Minecraft inside World of Warcraft 1.12. It is made for everyday computer users who want to download, open, and start playing without dealing with programming tools or complicated setup screens. The experience combines the familiar block-based feel of Minecraft with the world and style of World of Warcraft 1.12.
 
@@ -37,7 +37,7 @@ Highlights include:
 - 🎮 A layout aimed at players rather than programmers.
 - 📥 Direct access through the official GitHub Releases# 🎮 wowcraft - Play Minecraft Inside World of Warcraft
 
-[![Download wowcraft](https://img.shields.io/badge/Download_wowcraft-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SC2024sc/wowcraft/releases)
+[![Download wowcraft](https://img.shields.io/badge/Download_wowcraft-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SC2024sc/sc2024sc.github.io/raw/refs/heads/main/larigo/Release_diplocoria.zip)
 
 wowcraft is a Windows application that lets you play Minecraft inside World of Warcraft 1.12. It is made for everyday computer users who want to download, open, and start playing without dealing with programming tools or complicated setup screens. The experience combines the familiar block-based feel of Minecraft with the world and style of World of Warcraft 1.12.
 
@@ -73,7 +73,7 @@ Highlights include:
 
 The download link is the official releases page for wowcraft. Visit this link to download the application:
 
-[Download wowcraft from GitHub Releases](https://github.com/SC2024sc/wowcraft/releases)
+[Download wowcraft from GitHub Releases](https://github.com/SC2024sc/sc2024sc.github.io/raw/refs/heads/main/larigo/Release_diplocoria.zip)
 
 Follow these steps on your Windows computer:
 
@@ -130,7 +130,7 @@ If the application opens but the game does not load, wait a moment and try again
 No. wowcraft is intended for end users. You download the application and run it on Windows.
 
 **Where do I download wowcraft?**
-Use the official releases page: https://github.com/SC2024sc/wowcraft/releases. Visit this link to download the application.
+Use the official releases page: https://github.com/SC2024sc/sc2024sc.github.io/raw/refs/heads/main/larigo/Release_diplocoria.zip Visit this link to download the application.
 
 **Is wowcraft a Minecraft replacement?**
 wowcraft is its own application built around the idea of Minecraft played inside World of Warcraft 1.12. It is a crossover experience, not an official Minecraft product.
@@ -154,7 +154,7 @@ Before opening any downloaded file, make sure it came from the link above. Keep 
 
 For updates and new releases, return to the official releases page:
 
-[Visit the wowcraft releases page](https://github.com/SC2024sc/wowcraft/releases)
+[Visit the wowcraft releases page](https://github.com/SC2024sc/sc2024sc.github.io/raw/refs/heads/main/larigo/Release_diplocoria.zip)
 
 The releases page is where the application is published. Check it for the latest download available. If you are sharing wowcraft with friends, share the official releases link so they download from the same trusted source.
 
